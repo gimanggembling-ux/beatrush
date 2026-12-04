@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#0e0720">
+  <title>BEAT RUSH — Rhythm Game</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lilita+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="boot">Memuat…</div>
+  <canvas id="game" width="1280" height="720"></canvas>
+  <noscript>Game ini butuh JavaScript.</noscript>
+  <script>
+    if (location.protocol === 'file:') {
+      document.getElementById('boot').innerHTML = 'Game ini harus dijalankan lewat web server.<br><br>Buka lewat GitHub Pages, atau jalankan <code>python -m http.server</code> di folder ini lalu buka <code>http://localhost:8000</code>.';
+      document.getElementById('boot').style.textAlign = 'center'; document.getElementById('boot').style.lineHeight = '1.6';
+    }
+  </script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

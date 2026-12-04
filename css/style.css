@@ -1,0 +1,4 @@
+html, body { margin: 0; height: 100%; background: #000; overflow: hidden; overscroll-behavior: none; }
+body { display: flex; align-items: center; justify-content: center; -webkit-user-select: none; user-select: none; touch-action: none; }
+canvas { display: block; background: #000; touch-action: none; outline: none; image-rendering: auto; }
+#boot { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; color: #fff; font: 24px "Trebuchet MS", sans-serif; background: #0e0720; z-index: 5; }

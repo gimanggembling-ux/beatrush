@@ -1,0 +1,24 @@
+{
+  "songs": [
+    {
+      "id": "jane",
+      "title": "Jane",
+      "artist": "Lyric Video Edition",
+      "audio": "assets/songs/jane.mp3",
+      "video": "assets/songs/jane.mp4",
+      "cover": "assets/songs/jane-cover.jpg",
+      "chart": "assets/charts/jane.json",
+      "colors": { "a": "#ff4fa3", "b": "#5b2bff", "bg": "#1a0a2e" }
+    },
+    {
+      "id": "dramatic",
+      "title": "Dramatic",
+      "artist": "Your Upload",
+      "audio": "assets/songs/dramatic.mp3",
+      "video": null,
+      "cover": "assets/songs/dramatic-cover.png",
+      "chart": "assets/charts/dramatic.json",
+      "colors": { "a": "#35e0b5", "b": "#2a7bff", "bg": "#06222a" }
+    }
+  ]
+}
